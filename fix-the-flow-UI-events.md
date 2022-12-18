@@ -42,6 +42,11 @@ function rotatebutton() {
 ```
 
 
+![IMG_1390](https://user-images.githubusercontent.com/94745953/208309084-d99254b2-5308-45cb-b138-dddefeee7a92.jpg)
+
+
+
+
 Ik heb geprobeerd om UI events, buttons en JavaScript te gebruiken om interactiviteit toe te voegen aan de gebruikersinterface voor deze opdracht. Hiervoor heb ik CSS animations met keyframes gebruikt en voor Javascript heb ik selector, addEventListener, function. 
 
 Ik vind het leuk om te experimenteren met deze verschillende technieken om interactiviteit en visuele effecten toe te voegen aan mijn projecten. Het geeft me de mogelijkheid om mijn creativiteit te tonen en om te proberen interessante en aantrekkelijke gebruikersinterfaces te creëren
